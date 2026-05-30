@@ -1,0 +1,10 @@
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/controller/SubjectController.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/SmartStudyPlannerApplication.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/controller/PlanController.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/model/Subject.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/service/SubjectService.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/model/Plan.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/repository/PlanRepository.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/dto/SubjectDTO.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/service/PlanService.java
+/Users/mayur/smart-study-planner/backend/src/main/java/com/studyplanner/repository/SubjectRepository.java
