@@ -1,45 +1,170 @@
-# Smart Study Planner
+# 📚 Smart Study Planner
 
-A starter full-stack study planner with a Spring Boot backend and React frontend.
+A Full Stack Web Application that helps students generate personalized study schedules based on subject difficulty, available study hours, and study duration.
 
-## Backend
+---
 
-Location: `backend/`
+## 🚀 Features
 
-### Run
+✅ Add and manage study subjects
 
-1. Open a terminal in `backend/`
-2. Build and run:
-   ```bash
-   mvn spring-boot:run
-   ```
-3. The API will be available at `http://localhost:8080`
-4. H2 console: `http://localhost:8080/h2-console`
+✅ Difficulty-based study planning
 
-## Frontend
+✅ Smart study hour allocation
 
-Location: `frontend/`
+✅ Day-wise study schedule generation
 
-### Run
+✅ Plan history tracking
 
-1. Open a terminal in `frontend/`
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the app:
-   ```bash
-   npm start
-   ```
-4. The React app will run on `http://localhost:3000`
+✅ Responsive and user-friendly interface
 
-## Project Structure
+---
 
-- `backend/` — Spring Boot REST API for managing subjects
-- `frontend/` — React UI to add subjects and build a study plan
-- `database/` — example SQL schema for subject storage
+## 🛠 Tech Stack
 
-## Notes
+### Frontend
 
-- The React frontend proxies API requests to `http://localhost:8080`
-- Spring Boot uses an in-memory H2 database by default
+* React.js
+* JavaScript
+* CSS
+
+### Backend
+
+* Spring Boot
+* Java
+* REST APIs
+
+### Database
+
+* H2 Database
+
+---
+
+## 📊 Study Planning Logic
+
+The application uses a weighted allocation system:
+
+| Difficulty | Weight |
+| ---------- | ------ |
+| Hard       | 3      |
+| Medium     | 2      |
+| Easy       | 1      |
+
+Study hours are distributed proportionally based on subject difficulty.
+
+### Example
+
+Input:
+
+* Daily Study Hours = 6
+* Subjects:
+
+  * Java (Hard)
+  * Aptitude (Medium)
+  * Computer Networks (Easy)
+
+Generated Plan:
+
+* Java → 3 Hours
+* Aptitude → 2 Hours
+* Computer Networks → 1 Hour
+
+---
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home](screenshots/home.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Generated Study Plan
+
+![Generated Plan](screenshots/generated-plan.png)
+
+---
+
+## 📂 Project Structure
+
+```text
+smart-study-planner/
+│
+├── backend/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── model/
+│   └── dto/
+│
+├── frontend/
+│   ├── components/
+│   ├── pages/
+│   └── services/
+│
+├── screenshots/
+│   ├── home.png
+│   ├── dashboard.png
+│   └── generated-plan.png
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone <https://github.com/Mayur-ghuge/smart-study-planner>
+```
+
+### Backend
+
+```bash
+cd backend
+mvn spring-boot:run
+```
+
+Server runs on:
+
+```text
+http://localhost:8080
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Application runs on:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 🔮 Future Improvements
+
+* User Authentication
+* Progress Tracking
+* Study Analytics Dashboard
+* Export Plans as PDF
+* Cloud Deployment
+
+---
+
+## 👨‍💻 Author
+
+**Mayur Ghuge**
+
+Aspiring Full Stack Java Developer
+
+Built using React.js and Spring Boot.
